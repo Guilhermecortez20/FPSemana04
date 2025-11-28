@@ -1,0 +1,11 @@
+# Ignorar ficheiros de compilação Python
+__pycache__/
+*.pyc
+
+# Ignorar ambientes virtuais
+venv/
+.env/
+
+# Ignorar ficheiros do sistema
+.DS_Store
+Thumbs.db
